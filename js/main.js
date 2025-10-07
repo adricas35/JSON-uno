@@ -22,3 +22,4 @@ fetch("perfil.json")
         console.error("Error al cargar el JSON:", error);
     
 });
+
